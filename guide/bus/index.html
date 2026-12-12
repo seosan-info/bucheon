@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부천 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 부천 생활정보</title>
+<meta name="description" content="부천 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/bucheon/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="부천 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 부천 생활정보">
+<meta property="og:description" content="부천 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/bucheon/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.nw{white-space:nowrap;overflow-wrap:normal}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "부천 생활정보", "item": "https://seosan-info.github.io/bucheon/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/bucheon/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/bucheon/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 부천 생활정보 열기</a>
+<p class="site">부천 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>부천 버스노선표 — 시내버스·시외버스 시간표</h1>
+<p class="lead">부천에서 타는 시내버스 노선과 정류장, 시외·고속버스 시간표입니다. 노선·경유지·첫차·막차·요금을 표로 정리했습니다.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>시내버스 노선 53개</h2>
+<p class="note">첫차·막차는 기점 출발 기준입니다. 출발 시각은 교통 상황에 따라 달라질 수 있습니다. ‘—’는 공개 자료에 출발 시각이 없는 노선입니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>운행 방면</th><th>운행 시각</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">3</span></td><td class="cell">3 소사공영차고지 → 김포공항국내선(9번홈)</td><td class="cell"><span class="nw">04:20~23:20</span></td></tr>
+<tr><td class="cell"><span class="nw">5</span></td><td class="cell">5 고강공영차고지 → 부천테크노파크3단지300동앞</td><td class="cell"><span class="nw">04:40~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">5-3</span></td><td class="cell">5-3 부천역북부(기점) → 상동역1번출구.부천터미널소풍</td><td class="cell"><span class="nw">05:20~23:50</span></td></tr>
+<tr><td class="cell"><span class="nw">5-4</span></td><td class="cell">5-4 부천역북부(기점) → 부천체육관북문</td><td class="cell"><span class="nw">05:20~23:20</span></td></tr>
+<tr><td class="cell"><span class="nw">6</span></td><td class="cell">6 전진아파트 → 신중동역3번출구.원미경찰서.롯데백화점</td><td class="cell"><span class="nw">05:00~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">6-2</span></td><td class="cell">6-2 대장공영차고지 → 전진아파트</td><td class="cell"><span class="nw">05:05~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">8</span></td><td class="cell">8 대장공영차고지 → 고강동우체국</td><td class="cell"><span class="nw">05:10~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">10</span></td><td class="cell">10 용못내공원 → 여의도환승센터(1번승강장)</td><td class="cell"><span class="nw">04:30~23:15</span></td></tr>
+<tr><td class="cell"><span class="nw">10A</span></td><td class="cell">10A 부천옥길전기차충전소(기점) → 역곡역.역곡남부시장</td><td class="cell"><span class="nw">05:30~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">12-1</span></td><td class="cell">12-1 대장동종점 → 괴안사거리.삼오유치원</td><td class="cell"><span class="nw">04:50~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">16</span></td><td class="cell">16 대장공영차고지 → 송내역B</td><td class="cell"><span class="nw">04:25~23:40</span></td></tr>
+<tr><td class="cell"><span class="nw">19</span></td><td class="cell">19 대장공영차고지 → 브리즈힐.센트리뷰</td><td class="cell"><span class="nw">05:00~22:25</span></td></tr>
+<tr><td class="cell"><span class="nw">20</span></td><td class="cell">20 고강공영차고지 → 송내역남부</td><td class="cell"><span class="nw">05:10~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">23</span></td><td class="cell">23 고강공영차고지 → 송내역A</td><td class="cell"><span class="nw">04:40~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">23-2</span></td><td class="cell">23-2 소사공영차고지 → 라일락마을어린이공원</td><td class="cell"><span class="nw">04:50~22:55</span></td></tr>
+<tr><td class="cell"><span class="nw">25</span></td><td class="cell">25 소사공영차고지 → 깊은구지사거리</td><td class="cell"><span class="nw">05:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">27</span></td><td class="cell">27 다정한마을.래미안아파트 → 송내역B</td><td class="cell"><span class="nw">05:10~23:20</span></td></tr>
+<tr><td class="cell"><span class="nw">33</span></td><td class="cell">33 상동회차지(기점) → 대림아파트</td><td class="cell"><span class="nw">05:30</span></td></tr>
+<tr><td class="cell"><span class="nw">50</span></td><td class="cell">50 고강공영차고지 → 송내역남부</td><td class="cell"><span class="nw">04:50~22:45</span></td></tr>
+<tr><td class="cell"><span class="nw">52</span></td><td class="cell">52 상동회차지(기점) → 온수남부</td><td class="cell"><span class="nw">05:20~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">53</span></td><td class="cell">53 대장공영차고지 → 청구아파트</td><td class="cell"><span class="nw">04:20~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">55</span></td><td class="cell">55 소사공영차고지 → 역곡역.역곡남부시장</td><td class="cell"><span class="nw">05:00~23:45</span></td></tr>
+<tr><td class="cell"><span class="nw">55-1</span></td><td class="cell">55-1 소안초등학교.중흥S클래스 → 역곡역.역곡남부시장</td><td class="cell"><span class="nw">05:00~23:48</span></td></tr>
+<tr><td class="cell"><span class="nw">56</span></td><td class="cell">56 부천영상행복주택 → 청구아파트</td><td class="cell"><span class="nw">04:00~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">56-1</span></td><td class="cell">56-1 부천남부생태공원입구 → 고강차고지입구</td><td class="cell"><span class="nw">05:00~23:45</span></td></tr>
+<tr><td class="cell"><span class="nw">56-2</span></td><td class="cell">56-2 부천남부생태공원입구 → 주공2.중흥S클래스.소안초등학교</td><td class="cell"><span class="nw">06:20~20:50</span></td></tr>
+<tr><td class="cell"><span class="nw">57</span></td><td class="cell">57 소사공영차고지 → 온수남부역</td><td class="cell"><span class="nw">05:00~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">57-1</span></td><td class="cell">57-1 부천남부생태공원 → 호반베르디움.자이</td><td class="cell"><span class="nw">05:00~23:35</span></td></tr>
+<tr><td class="cell"><span class="nw">58-1</span></td><td class="cell">58-1 고강공영차고지 → 까치울역4번출구.까치울전원마을3.4단지</td><td class="cell"><span class="nw">05:00~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">58-2</span></td><td class="cell">58-2 오정구청 → 신중동역3번출구.롯데백화점</td><td class="cell"><span class="nw">05:40~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">59</span></td><td class="cell">59 푸른마을 → 화곡역7번출구A</td><td class="cell"><span class="nw">05:10~22:40</span></td></tr>
+<tr><td class="cell"><span class="nw">59-1</span></td><td class="cell">59-1 부천영상행복주택 → 화곡역6번출구</td><td class="cell"><span class="nw">05:05~22:35</span></td></tr>
+<tr><td class="cell"><span class="nw">60</span></td><td class="cell">60 부천옥길전기차충전소(기점) → 부천테크노파크4단지401동앞</td><td class="cell"><span class="nw">05:00~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">60-1</span></td><td class="cell">60-1 고강공영차고지 → 소사구청.소사푸르지오</td><td class="cell"><span class="nw">05:00~23:10</span></td></tr>
+<tr><td class="cell"><span class="nw">66</span></td><td class="cell">66 상동회차지(기점) → 용못내공원.옥길동종점</td><td class="cell"><span class="nw">05:10~23:30</span></td></tr>
+<tr><td class="cell"><span class="nw">70</span></td><td class="cell">70 고강공영차고지 → 송내역A</td><td class="cell"><span class="nw">04:50~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">70-2</span></td><td class="cell">70-2 춘의동차고지 → 국회의사당역5번출구</td><td class="cell"><span class="nw">04:10~23:15</span></td></tr>
+<tr><td class="cell"><span class="nw">70-3</span></td><td class="cell">70-3 대장공영차고지 → 경방타임스퀘어.신세계백화점</td><td class="cell"><span class="nw">04:20~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">71</span></td><td class="cell">71 소사공영차고지 → 송정역</td><td class="cell"><span class="nw">04:50~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">75</span></td><td class="cell">75 고강공영차고지 → KTX광명역2번출구</td><td class="cell"><span class="nw">03:45~22:20</span></td></tr>
+<tr><td class="cell"><span class="nw">77</span></td><td class="cell">77 고강공영차고지 → 부천종합운동장역.부천FC</td><td class="cell"><span class="nw">05:00~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">83</span></td><td class="cell">83 대장공영차고지 → 여의도환승센터(1번승강장)</td><td class="cell"><span class="nw">04:10</span></td></tr>
+<tr><td class="cell"><span class="nw">88</span></td><td class="cell">88 대장공영차고지 → 여의도환승센터(4번승강장)</td><td class="cell"><span class="nw">03:50~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">95</span></td><td class="cell">95 대장공영차고지 → 소중3길사거리.다승프라임빌라</td><td class="cell"><span class="nw">04:40~22:50</span></td></tr>
+<tr><td class="cell"><span class="nw">98</span></td><td class="cell">98 오정물류단지.충전소 → 목운초등학교.목운중학교</td><td class="cell"><span class="nw">04:50~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">99</span></td><td class="cell">99 부천옥길전기차충전소(기점) → 브리즈힐.센트리뷰</td><td class="cell"><span class="nw">05:10~22:00</span></td></tr>
+<tr><td class="cell"><span class="nw">700</span></td><td class="cell">700 부개역.상동차고지 → 63빌딩.가톨릭대학교여의도성모병원</td><td class="cell"><span class="nw">05:10~01:20</span></td></tr>
+<tr><td class="cell"><span class="nw">G8808</span></td><td class="cell">G8808 대장공영차고지 → 동안경찰서.범계역</td><td class="cell"><span class="nw">05:10~21:40</span></td></tr>
+<tr><td class="cell"><span class="nw">M6467</span></td><td class="cell">M6467 부천대학교소사캠퍼스 → 양재역.서초문화예술회관(중)</td><td class="cell"><span class="nw">05:30~23:00</span></td></tr>
+<tr><td class="cell"><span class="nw">P9501(출근)</span></td><td class="cell">P9501(출근) 별빛마루도서관.소사경찰서 → 판교제2테크노밸리</td><td class="cell"><span class="nw">06:30~07:00</span></td></tr>
+<tr><td class="cell"><span class="nw">P9501(퇴근)</span></td><td class="cell">P9501(퇴근) 판교제2테크노밸리 → 별빛마루도서관.소사경찰서</td><td class="cell"><span class="nw">18:30~19:00</span></td></tr>
+<tr><td class="cell"><span class="nw">부천똑버스01</span></td><td class="cell">부천똑버스01 고강공영차고지 → 고강공영차고지</td><td class="cell"><span class="nw">06:00~22:30</span></td></tr>
+<tr><td class="cell"><span class="nw">부천똑버스02</span></td><td class="cell">부천똑버스02 부천남부생태공원후문 → 범박동행정복지센터</td><td class="cell"><span class="nw">06:00~22:30</span></td></tr>
+</tbody></table></div>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 53개와 정류장 0곳입니다. 자료 기준 2026-12-12. 출처: TAGO 국가대중교통정보센터 부천시(31050) 노선 정보 · 카카오맵 버스노선.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">3</td><td class="cell">일반버스</td><td class="cell">04:20</td><td class="cell">23:20</td><td class="cell">0</td></tr>
+<tr><td class="cell">5</td><td class="cell">일반버스</td><td class="cell">04:40</td><td class="cell">23:10</td><td class="cell">0</td></tr>
+<tr><td class="cell">5-3</td><td class="cell">일반버스</td><td class="cell">05:20</td><td class="cell">23:50</td><td class="cell">0</td></tr>
+<tr><td class="cell">5-4</td><td class="cell">일반버스</td><td class="cell">05:20</td><td class="cell">23:20</td><td class="cell">0</td></tr>
+<tr><td class="cell">6</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">6-2</td><td class="cell">일반버스</td><td class="cell">05:05</td><td class="cell">23:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">8</td><td class="cell">일반버스</td><td class="cell">05:10</td><td class="cell">23:10</td><td class="cell">0</td></tr>
+<tr><td class="cell">10</td><td class="cell">일반버스</td><td class="cell">04:30</td><td class="cell">23:15</td><td class="cell">0</td></tr>
+<tr><td class="cell">10A</td><td class="cell">일반버스</td><td class="cell">05:30</td><td class="cell">23:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">12-1</td><td class="cell">일반버스</td><td class="cell">04:50</td><td class="cell">23:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">16</td><td class="cell">일반버스</td><td class="cell">04:25</td><td class="cell">23:40</td><td class="cell">0</td></tr>
+<tr><td class="cell">19</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">22:25</td><td class="cell">0</td></tr>
+<tr><td class="cell">20</td><td class="cell">일반버스</td><td class="cell">05:10</td><td class="cell">22:50</td><td class="cell">0</td></tr>
+<tr><td class="cell">23</td><td class="cell">일반버스</td><td class="cell">04:40</td><td class="cell">22:50</td><td class="cell">0</td></tr>
+<tr><td class="cell">23-2</td><td class="cell">일반버스</td><td class="cell">04:50</td><td class="cell">22:55</td><td class="cell">0</td></tr>
+<tr><td class="cell">25</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">22:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">27</td><td class="cell">일반버스</td><td class="cell">05:10</td><td class="cell">23:20</td><td class="cell">0</td></tr>
+<tr><td class="cell">33</td><td class="cell">일반버스</td><td class="cell">05:30</td><td class="cell">-</td><td class="cell">0</td></tr>
+<tr><td class="cell">50</td><td class="cell">일반버스</td><td class="cell">04:50</td><td class="cell">22:45</td><td class="cell">0</td></tr>
+<tr><td class="cell">52</td><td class="cell">일반버스</td><td class="cell">05:20</td><td class="cell">23:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">53</td><td class="cell">일반버스</td><td class="cell">04:20</td><td class="cell">23:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">55</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:45</td><td class="cell">0</td></tr>
+<tr><td class="cell">55-1</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:48</td><td class="cell">0</td></tr>
+<tr><td class="cell">56</td><td class="cell">일반버스</td><td class="cell">04:00</td><td class="cell">23:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">56-1</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:45</td><td class="cell">0</td></tr>
+<tr><td class="cell">56-2</td><td class="cell">일반버스</td><td class="cell">06:20</td><td class="cell">20:50</td><td class="cell">0</td></tr>
+<tr><td class="cell">57</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">57-1</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:35</td><td class="cell">0</td></tr>
+<tr><td class="cell">58-1</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:10</td><td class="cell">0</td></tr>
+<tr><td class="cell">58-2</td><td class="cell">일반버스</td><td class="cell">05:40</td><td class="cell">22:50</td><td class="cell">0</td></tr>
+<tr><td class="cell">59</td><td class="cell">일반버스</td><td class="cell">05:10</td><td class="cell">22:40</td><td class="cell">0</td></tr>
+<tr><td class="cell">59-1</td><td class="cell">일반버스</td><td class="cell">05:05</td><td class="cell">22:35</td><td class="cell">0</td></tr>
+<tr><td class="cell">60</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">60-1</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:10</td><td class="cell">0</td></tr>
+<tr><td class="cell">66</td><td class="cell">일반버스</td><td class="cell">05:10</td><td class="cell">23:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">70</td><td class="cell">일반버스</td><td class="cell">04:50</td><td class="cell">22:50</td><td class="cell">0</td></tr>
+<tr><td class="cell">70-2</td><td class="cell">일반버스</td><td class="cell">04:10</td><td class="cell">23:15</td><td class="cell">0</td></tr>
+<tr><td class="cell">70-3</td><td class="cell">일반버스</td><td class="cell">04:20</td><td class="cell">22:50</td><td class="cell">0</td></tr>
+<tr><td class="cell">71</td><td class="cell">일반버스</td><td class="cell">04:50</td><td class="cell">23:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">75</td><td class="cell">일반버스</td><td class="cell">03:45</td><td class="cell">22:20</td><td class="cell">0</td></tr>
+<tr><td class="cell">77</td><td class="cell">일반버스</td><td class="cell">05:00</td><td class="cell">23:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">83</td><td class="cell">일반버스</td><td class="cell">04:10</td><td class="cell">-</td><td class="cell">0</td></tr>
+<tr><td class="cell">88</td><td class="cell">일반버스</td><td class="cell">03:50</td><td class="cell">23:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">95</td><td class="cell">일반버스</td><td class="cell">04:40</td><td class="cell">22:50</td><td class="cell">0</td></tr>
+<tr><td class="cell">98</td><td class="cell">일반버스</td><td class="cell">04:50</td><td class="cell">22:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">99</td><td class="cell">일반버스</td><td class="cell">05:10</td><td class="cell">22:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">700</td><td class="cell">좌석버스</td><td class="cell">05:10</td><td class="cell">01:20</td><td class="cell">0</td></tr>
+<tr><td class="cell">G8808</td><td class="cell">직행좌석버스</td><td class="cell">05:10</td><td class="cell">21:40</td><td class="cell">0</td></tr>
+<tr><td class="cell">M6467</td><td class="cell">광역급행버스</td><td class="cell">05:30</td><td class="cell">23:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">P9501(출근)</td><td class="cell">직행좌석버스</td><td class="cell">06:30</td><td class="cell">07:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">P9501(퇴근)</td><td class="cell">직행좌석버스</td><td class="cell">18:30</td><td class="cell">19:00</td><td class="cell">0</td></tr>
+<tr><td class="cell">부천똑버스01</td><td class="cell">시내버스</td><td class="cell">06:00</td><td class="cell">22:30</td><td class="cell">0</td></tr>
+<tr><td class="cell">부천똑버스02</td><td class="cell">시내버스</td><td class="cell">06:00</td><td class="cell">22:30</td><td class="cell">0</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">3번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=5%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5-3번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=5-3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">5-4번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=5-4%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=6%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">6-2번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=6-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">8번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=8%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">10번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=10%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">10A번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=10A%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">12-1번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=12-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">16번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=16%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">19번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=19%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">20번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=20%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">23번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=23%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">23-2번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=23-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">25번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=25%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">27번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=27%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">33번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=33%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">50번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=50%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">52번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=52%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">53번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=53%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">55번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=55%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">55-1번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=55-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">56번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=56%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">56-1번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=56-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">56-2번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=56-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">57번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=57%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">57-1번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=57-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">58-1번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=58-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">58-2번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=58-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">59번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=59%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">59-1번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=59-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">60번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=60%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">60-1번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=60-1%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">66번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=66%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">70번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=70%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">70-2번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=70-2%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">70-3번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=70-3%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">71번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=71%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">75번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=75%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">77번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=77%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">83번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=83%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">88번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=88%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">95번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=95%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">98번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=98%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">99번 <span class="meta">일반버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=99%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">700번 <span class="meta">좌석버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=700%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">G8808번 <span class="meta">직행좌석버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=G8808%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">M6467번 <span class="meta">광역급행버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=M6467%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">P9501(출근)번 <span class="meta">직행좌석버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=P9501%28%EC%B6%9C%EA%B7%BC%29%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">P9501(퇴근)번 <span class="meta">직행좌석버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=P9501%28%ED%87%B4%EA%B7%BC%29%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">부천똑버스01번 <span class="meta">시내버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%B6%80%EC%B2%9C%EB%98%91%EB%B2%84%EC%8A%A401%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">부천똑버스02번 <span class="meta">시내버스</span></p>
+<p class="links"><a href="https://map.kakao.com/?q=%EB%B6%80%EC%B2%9C%EB%98%91%EB%B2%84%EC%8A%A402%EB%B2%88%EB%B2%84%EC%8A%A4%20%EB%B6%80%EC%B2%9C" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<h2>부천터미널소풍 출발 시외·고속버스 40개 노선</h2>
+<p class="note">시외버스와 인천공항 리무진(7001)이 이 터미널에서 출발합니다. 수도권 남부(안양·수원·안산·시흥)와 충청·호남·강원 방면 노선이 있습니다. 지하철 1호선 송내역·부천역과 버스로 이어집니다.</p>
+<p class="desc">부천터미널소풍 — 부천시 원미구 송내대로 239 (상동) · 032-719-2158</p>
+<p class="meta">공항 1 · 시외 39</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>요금</th><th>소요</th><th>출발 시각</th><th>편수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell"><span class="nw">인천공항 T1·T2</span></td><td class="cell">8,100원 (심야 9,700원)</td><td class="cell">약 1시간 10분</td><td class="cell"><span class="nw">02:10</span> · <span class="nw">04:20</span> · <span class="nw">04:30</span> · <span class="nw">04:50</span> · <span class="nw">05:15</span> · <span class="nw">05:50</span> · <span class="nw">06:40</span> · <span class="nw">07:30</span> · <span class="nw">08:30</span> · <span class="nw">09:30</span> · <span class="nw">10:10</span> · <span class="nw">11:00</span> · <span class="nw">11:50</span> · <span class="nw">12:40</span> · <span class="nw">13:30</span> · <span class="nw">14:20</span> · <span class="nw">15:10</span> · <span class="nw">16:00</span> · <span class="nw">16:50</span> · <span class="nw">17:40</span> · <span class="nw">18:30</span> · <span class="nw">19:40</span> · <span class="nw">20:30</span> · <span class="nw">22:10</span></td><td class="cell"><span class="nw">24회</span></td><td class="cell">부천터미널소풍 출발 7001번 선진고속 리무진 · 하루 24회 · 부천소방서·소사역지하차도·소새울역·시흥ABC행복학습타운을 거쳐 인천공항 T1·T2로 갑니다. 02:10·22:10은 심야편입니다. 공항에서 부천으로 오는 편은 T2 기준 06:40~22:20에 하루 20회 안팎 운행합니다.</td></tr>
+<tr><td class="cell"><span class="nw">안양</span></td><td class="cell">3,300원 (일반 2,500~2,600원)</td><td class="cell">약 36분</td><td class="cell"><span class="nw">06:20</span> · <span class="nw">06:30</span> · <span class="nw">06:50</span> · <span class="nw">07:00</span> · <span class="nw">07:30</span> · <span class="nw">08:00</span> · <span class="nw">08:45</span> · <span class="nw">08:50</span> · <span class="nw">09:40</span> · <span class="nw">10:00</span> · <span class="nw">10:30</span> · <span class="nw">11:00</span> · <span class="nw">12:00</span> · <span class="nw">12:30</span> · <span class="nw">13:10</span> · <span class="nw">13:30</span> · <span class="nw">14:30</span> · <span class="nw">15:00</span> · <span class="nw">16:10</span> · <span class="nw">17:00</span> · <span class="nw">17:10</span> · <span class="nw">17:30</span> · <span class="nw">18:50</span> · <span class="nw">19:30</span></td><td class="cell"><span class="nw">24회</span></td><td class="cell">부천터미널소풍 출발 · 하루 24~25회 · 부천터미널과 가장 자주 오가는 노선입니다. 호계(안양) 정류소를 거치는 편이 많습니다.</td></tr>
+<tr><td class="cell"><span class="nw">호계(안양)</span></td><td class="cell">4,100원 (일반 3,200원)</td><td class="cell">약 51분</td><td class="cell"><span class="nw">06:20</span> · <span class="nw">06:50</span> · <span class="nw">07:00</span> · <span class="nw">07:30</span> · <span class="nw">08:00</span> · <span class="nw">08:45</span> · <span class="nw">09:40</span> · <span class="nw">10:00</span> · <span class="nw">10:30</span> · <span class="nw">11:00</span> · <span class="nw">12:00</span> · <span class="nw">12:30</span> · <span class="nw">13:30</span> · <span class="nw">14:30</span> · <span class="nw">15:00</span> · <span class="nw">16:10</span> · <span class="nw">17:00</span> · <span class="nw">17:10</span> · <span class="nw">18:50</span> · <span class="nw">19:30</span></td><td class="cell"><span class="nw">20회</span></td><td class="cell">부천터미널소풍 출발 · 하루 20회 · 평촌 방면 호계시외버스정류소까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">원주</span></td><td class="cell">17,900원</td><td class="cell">약 2시간 26분</td><td class="cell"><span class="nw">06:20</span> · <span class="nw">07:30</span> · <span class="nw">08:45</span> · <span class="nw">10:00</span> · <span class="nw">12:00</span> · <span class="nw">13:30</span> · <span class="nw">15:00</span> · <span class="nw">16:10</span> · <span class="nw">17:10</span> · <span class="nw">19:30</span></td><td class="cell"><span class="nw">10회</span></td><td class="cell">부천터미널소풍 출발 · 하루 10회 · 문막을 거쳐 원주시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">문막</span></td><td class="cell">15,400원</td><td class="cell">약 2시간 4분</td><td class="cell"><span class="nw">06:20</span> · <span class="nw">07:30</span> · <span class="nw">08:45</span> · <span class="nw">10:00</span> · <span class="nw">12:00</span> · <span class="nw">13:30</span> · <span class="nw">15:00</span> · <span class="nw">16:10</span> · <span class="nw">17:10</span> · <span class="nw">19:30</span></td><td class="cell"><span class="nw">10회</span></td><td class="cell">부천터미널소풍 출발 · 하루 10~12회 · 원주 방면 노선이 문막버스정류소를 지납니다.</td></tr>
+<tr><td class="cell"><span class="nw">고천</span></td><td class="cell">5,100원 (일반 3,900원)</td><td class="cell">약 1시간 4분</td><td class="cell"><span class="nw">06:20</span> · <span class="nw">07:30</span> · <span class="nw">08:00</span> · <span class="nw">08:45</span> · <span class="nw">10:00</span> · <span class="nw">12:00</span> · <span class="nw">13:30</span> · <span class="nw">15:00</span> · <span class="nw">16:10</span> · <span class="nw">17:10</span> · <span class="nw">19:30</span></td><td class="cell"><span class="nw">11회</span></td><td class="cell">부천터미널소풍 출발 · 하루 11~14회 · 의왕 고천시외버스정류장까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">수원</span></td><td class="cell">5,100원</td><td class="cell">약 1시간 7분</td><td class="cell"><span class="nw">07:40</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 수원버스터미널까지 갑니다. 같은 방면 오산·용인행 편을 함께 보세요.</td></tr>
+<tr><td class="cell"><span class="nw">오산역</span></td><td class="cell">8,900원</td><td class="cell">약 1시간 35분</td><td class="cell"><span class="nw">07:40</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 오산역환승센터(1호선·수인분당선)까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">서수원</span></td><td class="cell">4,300원</td><td class="cell">약 46분</td><td class="cell"><span class="nw">07:40</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 서수원버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">안산</span></td><td class="cell">3,900~4,700원</td><td class="cell">약 39분</td><td class="cell"><span class="nw">08:00</span> · <span class="nw">15:25</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">부천터미널소풍 출발 · 하루 2회 · 안산버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">시흥</span></td><td class="cell">3,700원</td><td class="cell">약 36분</td><td class="cell"><span class="nw">15:00</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 시흥종합버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">이천</span></td><td class="cell">9,100원</td><td class="cell">약 2시간 6분</td><td class="cell"><span class="nw">12:10</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 이천종합터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">천안</span></td><td class="cell">12,600원</td><td class="cell">약 1시간 27분</td><td class="cell"><span class="nw">06:30</span> · <span class="nw">09:30</span> · <span class="nw">11:30</span> · <span class="nw">14:30</span> · <span class="nw">16:30</span> · <span class="nw">19:50</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">부천터미널소풍 출발 · 하루 6회 · 천안시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">청주</span></td><td class="cell">17,700원</td><td class="cell">약 2시간 1분</td><td class="cell"><span class="nw">06:40</span> · <span class="nw">08:40</span> · <span class="nw">09:30</span> · <span class="nw">12:40</span> · <span class="nw">13:20</span> · <span class="nw">14:40</span> · <span class="nw">18:40</span></td><td class="cell"><span class="nw">7회</span></td><td class="cell">부천터미널소풍 출발 · 하루 7회 · 청주시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">충주</span></td><td class="cell">14,600원</td><td class="cell">약 2시간 29분</td><td class="cell"><span class="nw">08:00</span> · <span class="nw">15:00</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">부천터미널소풍 출발 · 하루 2회 · 충주공용버스터미널까지 갑니다. 08:00 차는 한국교통대를 먼저 지납니다.</td></tr>
+<tr><td class="cell"><span class="nw">한국교통대</span></td><td class="cell">13,700원</td><td class="cell">약 2시간 18분</td><td class="cell"><span class="nw">08:00</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 충주 한국교통대까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">제천</span></td><td class="cell">23,000원</td><td class="cell">약 2시간 42~58분</td><td class="cell"><span class="nw">06:50</span> · <span class="nw">10:30</span> · <span class="nw">14:30</span> · <span class="nw">18:50</span></td><td class="cell"><span class="nw">4회</span></td><td class="cell">부천터미널소풍 출발 · 하루 4회 · 제천버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">원주·영월</span></td><td class="cell">28,600원</td><td class="cell">약 2시간 57분</td><td class="cell"><span class="nw">12:30</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 영월시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">강릉</span></td><td class="cell">29,800원</td><td class="cell">약 3시간 23분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">09:40</span> · <span class="nw">12:00</span> · <span class="nw">17:00</span></td><td class="cell"><span class="nw">4회</span></td><td class="cell">부천터미널소풍 출발 · 하루 4회 · 강릉시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">속초</span></td><td class="cell">28,000원</td><td class="cell">약 3시간 31분</td><td class="cell"><span class="nw">06:30</span> · <span class="nw">13:10</span> · <span class="nw">17:30</span></td><td class="cell"><span class="nw">3회</span></td><td class="cell">부천터미널소풍 출발 · 하루 3회 · 속초시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">대전복합</span></td><td class="cell">20,600원</td><td class="cell">약 2시간 22분</td><td class="cell"><span class="nw">07:20</span> · <span class="nw">08:40</span> · <span class="nw">15:20</span> · <span class="nw">19:40</span></td><td class="cell"><span class="nw">4회</span></td><td class="cell">부천터미널소풍 출발 · 하루 4회 · 대전복합터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">대전청사·유성</span></td><td class="cell">20,600원</td><td class="cell">약 2시간 52분~3시간 8분</td><td class="cell"><span class="nw">13:40</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 대전청사 둔산정류소와 유성복합터미널을 지납니다.</td></tr>
+<tr><td class="cell"><span class="nw">세종</span></td><td class="cell">15,900~20,700원</td><td class="cell">약 2시간 10분~3시간 1분</td><td class="cell"><span class="nw">08:50</span> · <span class="nw">13:40</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">부천터미널소풍 출발 · 하루 2회 · 정부세종청사와 세종고속시외버스터미널로 갑니다. 08:50 차는 일반, 13:40 차는 우등입니다.</td></tr>
+<tr><td class="cell"><span class="nw">공주</span></td><td class="cell">22,700원</td><td class="cell">약 2시간 22분</td><td class="cell"><span class="nw">09:00</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 공주종합버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">서산·태안</span></td><td class="cell">12,200원</td><td class="cell">약 1시간 49분~2시간 5분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">09:40</span> · <span class="nw">11:00</span> · <span class="nw">13:40</span> · <span class="nw">15:00</span> · <span class="nw">17:40</span> · <span class="nw">20:40</span></td><td class="cell"><span class="nw">7회</span></td><td class="cell">부천터미널소풍 출발 · 하루 7회 · 서산공용버스터미널까지 갑니다. 같은 차가 구룡·운산·음암을 거쳐 태안까지 이어지는 편이 있습니다.</td></tr>
+<tr><td class="cell"><span class="nw">태안</span></td><td class="cell">15,900원</td><td class="cell">약 2시간 32분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">09:40</span> · <span class="nw">11:00</span> · <span class="nw">13:40</span> · <span class="nw">17:40</span> · <span class="nw">20:40</span></td><td class="cell"><span class="nw">6회</span></td><td class="cell">부천터미널소풍 출발 · 하루 6회 · 태안공영버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">당진</span></td><td class="cell">11,800원</td><td class="cell">약 1시간 20분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">09:40</span> · <span class="nw">11:00</span> · <span class="nw">13:40</span> · <span class="nw">15:00</span> · <span class="nw">17:40</span> · <span class="nw">20:40</span></td><td class="cell"><span class="nw">7회</span></td><td class="cell">부천터미널소풍 출발 · 하루 7회 · 기지시를 거쳐 당진버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">기지시</span></td><td class="cell">10,800원</td><td class="cell">약 1시간 12분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">09:40</span> · <span class="nw">11:00</span> · <span class="nw">13:40</span> · <span class="nw">15:00</span> · <span class="nw">17:40</span> · <span class="nw">20:40</span></td><td class="cell"><span class="nw">7회</span></td><td class="cell">부천터미널소풍 출발 · 하루 7회 · 당진 기지시버스정류장까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">전주</span></td><td class="cell">23,100~27,500원</td><td class="cell">약 2시간 57분~4시간 16분</td><td class="cell"><span class="nw">07:00</span> · <span class="nw">08:50</span> · <span class="nw">11:00</span> · <span class="nw">13:00</span> · <span class="nw">17:00</span></td><td class="cell"><span class="nw">5회</span></td><td class="cell">부천터미널소풍 출발 · 하루 5회 · 전주시외버스공용터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">군산</span></td><td class="cell">25,400원</td><td class="cell">약 2시간 51분</td><td class="cell"><span class="nw">16:00</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 군산시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">익산</span></td><td class="cell">30,200원</td><td class="cell">약 3시간 22분</td><td class="cell"><span class="nw">16:00</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 익산시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">광주(유스퀘어)</span></td><td class="cell">33,700원</td><td class="cell">약 3시간 33분</td><td class="cell"><span class="nw">09:00</span> · <span class="nw">11:00</span> · <span class="nw">16:00</span></td><td class="cell"><span class="nw">3회</span></td><td class="cell">부천터미널소풍 출발 · 하루 3회 · 광주종합버스터미널(유스퀘어)까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">목포</span></td><td class="cell">41,400~49,000원</td><td class="cell">약 4시간 5분</td><td class="cell"><span class="nw">08:00</span> · <span class="nw">15:25</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">부천터미널소풍 출발 · 하루 2회 · 목포종합버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">무안·함평</span></td><td class="cell">41,000~43,400원</td><td class="cell">약 4시간 7~22분</td><td class="cell"><span class="nw">07:50</span> · <span class="nw">14:50</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">부천터미널소풍 출발 · 하루 2회 · 함평공영터미널과 무안버스터미널로 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">영광</span></td><td class="cell">35,100원</td><td class="cell">약 3시간 38분</td><td class="cell"><span class="nw">07:50</span> · <span class="nw">14:50</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">부천터미널소풍 출발 · 하루 2회 · 영광종합버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">원주·태백</span></td><td class="cell">42,100원</td><td class="cell">약 4시간 1분</td><td class="cell"><span class="nw">12:30</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 고한사북을 거쳐 태백버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">안동·영주</span></td><td class="cell">28,600~37,100원</td><td class="cell">약 3시간 12~46분</td><td class="cell"><span class="nw">07:30</span> · <span class="nw">15:00</span></td><td class="cell"><span class="nw">2회</span></td><td class="cell">부천터미널소풍 출발 · 하루 2회 · 풍기IC와 영주종합터미널을 거쳐 안동터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">울산</span></td><td class="cell">45,900원</td><td class="cell">약 5시간 35분</td><td class="cell"><span class="nw">07:40</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 울산신복정류소를 거쳐 울산시외버스터미널까지 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">창원·마산</span></td><td class="cell">43,300~58,200원</td><td class="cell">약 4시간 47분~5시간 1분</td><td class="cell"><span class="nw">08:30</span> · <span class="nw">12:20</span> · <span class="nw">15:20</span> · <span class="nw">18:10</span> · <span class="nw">23:00</span></td><td class="cell"><span class="nw">5회</span></td><td class="cell">부천터미널소풍 출발 · 하루 5회 · 마산시외버스터미널과 창원종합버스터미널로 갑니다.</td></tr>
+<tr><td class="cell"><span class="nw">함양·인월</span></td><td class="cell">48,100~52,700원</td><td class="cell">약 3시간 35분~4시간 5분</td><td class="cell"><span class="nw">15:20</span></td><td class="cell"><span class="nw">1회</span></td><td class="cell">부천터미널소풍 출발 · 하루 1회 · 함양과 인월지리산공용터미널로 갑니다.</td></tr>
+</tbody></table></div>
+<h2>기차역 11곳</h2>
+<p class="note">2026년 12월 기준 · 서해선·7호선 시간표는 2026년 9월 기준</p>
+<ul class="list">
+<li>
+<p class="nm">부천역</p>
+<p class="meta">1호선(경인선) · 부천시 소사구 부천로 1</p>
+<p class="desc">경인선 역으로 서울역·인천 방면 열차가 서고, 급행은 역곡·부천·송내 등 일부 역에만 정차합니다. 역 앞 부천역사거리에서 시내버스가 많이 다니고, 남부·북부광장에 버스정류장이 나뉘어 있습니다.</p>
+</li>
+<li>
+<p class="nm">소사역</p>
+<p class="meta">1호선(경인선) · 서해선 · 부천시 소사구 소사로 272</p>
+<p class="desc">1호선과 서해선이 만나는 환승역입니다. 서해선으로 김포공항·대곡(일산) 방면과 시흥시청·원시 방면을 오갈 수 있습니다.</p>
+</li>
+<li>
+<p class="nm">부천종합운동장역</p>
+<p class="meta">7호선 · 서해선 (GTX-B 공사 중) · 부천시 원미구 길주로 지하 502</p>
+<p class="desc">7호선과 서해선이 지나는 환승역입니다. 7호선은 평일 258회, 서해선은 평일 172회 정차하며 7호선 첫차는 상행 05:46·하행 05:35, 막차는 상행 24:48·하행 24:45입니다(2026년 9월 시간표). GTX-B는 공사 중으로 2031~2032년 개통 예정이라 아직 타지 못합니다. GTX-A가 지나는 역은 아닙니다.</p>
+</li>
+<li>
+<p class="nm">역곡역</p>
+<p class="meta">1호선(경인선) · 부천시 원미구 부일로 478</p>
+<p class="desc">1호선 급행이 서는 역으로 서울 방면 출퇴근 수요가 많습니다. 역 주변에 상권과 버스정류장이 모여 있습니다.</p>
+</li>
+<li>
+<p class="nm">송내역</p>
+<p class="meta">1호선(경인선) · 부천시 소사구 송내대로 지하 43</p>
+<p class="desc">1호선 급행 정차역입니다. 부천터미널소풍과 가까워 시외버스로 갈아타기 좋습니다.</p>
+</li>
+<li>
+<p class="nm">중동역</p>
+<p class="meta">1호선(경인선) · 부천시 원미구 중동로 지하 73</p>
+<p class="desc">1호선 역으로 중동·상동 생활권과 가깝습니다. 7호선 신중동역·상동역과는 버스로 이어집니다.</p>
+</li>
+<li>
+<p class="nm">신중동역</p>
+<p class="meta">7호선 · 부천시 원미구 신흥로 지하 400</p>
+<p class="desc">7호선 역으로 중동 중심 상권과 부천시청 방면 버스가 지납니다.</p>
+</li>
+<li>
+<p class="nm">상동역</p>
+<p class="meta">7호선 · 부천시 원미구 길주로 지하 104</p>
+<p class="desc">7호선 역으로 상동호수공원, 웅진플레이도시 방면 나들이에 쓰입니다.</p>
+</li>
+<li>
+<p class="nm">춘의역</p>
+<p class="meta">7호선 · 부천시 원미구 길주로 지하 330</p>
+<p class="desc">7호선 역으로 부천종합운동장역과 신중동역 사이에 있습니다.</p>
+</li>
+<li>
+<p class="nm">까치울역</p>
+<p class="meta">7호선 · 부천시 원미구 길주로 지하 626</p>
+<p class="desc">7호선 역으로 부천종합운동장역과 온수역 사이에 있습니다.</p>
+</li>
+<li>
+<p class="nm">원종역</p>
+<p class="meta">서해선 · 부천시 오정구 소사로 지하 153</p>
+<p class="desc">서해선 역으로 부천종합운동장역과 김포공항역 사이에 있습니다. 오정구 주민이 김포공항·대곡 방면으로 갈 때 씁니다.</p>
+</li>
+</ul>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/bucheon/">🏠 부천 생활정보</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/bucheon/guide/dong/">🏘️ 동·읍·면별 24곳</a></li>
+</ul>
+<p class="fine">부천 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
