@@ -378,6 +378,12 @@ def _event_end_day(period) -> str:
     return f"{int(y):04d}-{int(m):02d}-{int(d):02d}"
 
 
+def _build_today() -> str:
+    """빌드일(한국 시간 오늘) YYYY-MM-DD. 사이트 화면의 EV_TODAY 필터와 같은 날짜 기준을 쓴다."""
+    from datetime import datetime, timedelta, timezone
+    return datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+
+
 class Site:
     def __init__(self, repo: Path):
         self.repo = repo
@@ -404,8 +410,8 @@ class Site:
                            if (p.get("n"), p.get("addr")) not in {(q.get("n"), q.get("addr")) for q in self.park}]
         self.kids = [k for k in (self.data.get("kids") or []) if isinstance(k, dict)]
         # 이미 끝난 행사는 정적 가이드에서도 넣지 않는다 — 사이트의 EV_TODAY 필터와 같은 기준.
-        #   period 의 마지막 날짜가 배포일(meta.updated)보다 이전이면 지난 행사, 날짜가 없으면(연중·상설) 남긴다.
-        today = self.updated or ""
+        #   period 의 마지막 날짜가 빌드일(한국 시간 오늘)보다 이전이면 지난 행사, 날짜가 없으면(연중·상설) 남긴다.
+        today = _build_today() or (self.updated or "")
         self.events = [e for e in (self.data.get("events") or []) if isinstance(e, dict)
                        and not (today and (_event_end_day(e.get("period")) or today) < today)]
         deals = self.data.get("deals") or {}
@@ -1801,13 +1807,18 @@ def _routes_sections(bus, routes_json=None):
                 no_cell = f'<span class="nw">{esc(r.get("no"))}</span>'
                 if has_times:
                     first, last = r.get("first"), r.get("last")
-                    if first and last and first != last:
-                        span = f'<span class="nw">{esc(first)}~{esc(last)}</span>'
-                    elif first or last:
-                        span = f'<span class="nw">{esc(first or last)}</span>'
+                    if first and last:
+                        span = (f'<span class="nw">{esc(first)}~{esc(last)}</span>' if first != last
+                                else f'<span class="nw">{esc(first)}</span>')
+                    elif first:
+                        span = f'<span class="nw">{esc(first)}</span> · 막차 TAGO 미제공'
+                    elif last:
+                        span = f'<span class="nw">{esc(last)}</span> · 첫차 TAGO 미제공'
                     else:
-                        # 원자료(TAGO)에 출발 시각이 없는 노선 — 빈 칸 대신 표시를 남긴다
-                        span = '<span class="nw">—</span>'
+                        # 원자료(TAGO)에 출발 시각이 없는 노선 — 빈 칸 대신 안내 문구
+                        span = "첫차·막차 TAGO 미제공"
+                    if r.get("src"):
+                        span += f' ({esc(r.get("src"))})'
                     rows.append([no_cell, esc(dir_txt), span])
                 else:
                     n = stop_cnt.get(str(r.get("no") or ""))
@@ -1816,8 +1827,12 @@ def _routes_sections(bus, routes_json=None):
             kinds = {r.get("tp") for r in lst if r.get("tp")}
             if has_times:
                 head = ["노선", "운행 방면", "운행 시각"]
-                note = ("첫차·막차는 기점 출발 기준입니다. 출발 시각은 교통 상황에 따라 달라질 수 있습니다. "
-                        "‘—’는 공개 자료에 출발 시각이 없는 노선입니다.")
+                note = ("첫차·막차는 기점 출발 기준입니다. 출발 시각은 교통 상황에 따라 달라질 수 있습니다.")
+                if any(str(r.get("last") or "") == "00:00" for r in lst):
+                    note += " 막차 00:00은 자정(익일 0시) 출발입니다."
+                if any(not (r.get("first") and r.get("last")) for r in lst):
+                    note += (" TAGO(국가대중교통정보센터) 노선정보에 출발 시각이 등록되지 않은 노선은"
+                             " ‘TAGO 미제공’으로 적었으니 정류장 시간표나 실시간 버스 위치로 확인하세요.")
             else:
                 head = ["노선", "운행 방면", "정류장 수"]
                 note = ("첫차·막차 시각은 공개 자료에 없어 싣지 않았습니다. 정류장 수는 그 노선이 지나는 정류장을 모두 센 값"
