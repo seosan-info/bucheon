@@ -2645,7 +2645,7 @@ function cityCard(){
     return (na - nb) || String(a.no).localeCompare(String(b.no), 'ko', { numeric:true });
   });
   return busCard('부천 시내버스 노선 ' + list.length + '개',
-    'TAGO 2026-12-12 기준',
+    'TAGO 2026-12-13 기준',
     '<div class="rtlines">' + list.map(cityRouteRow).join('') + '</div>');
 }
 
@@ -4799,7 +4799,7 @@ function bmReset(){
 }
 function loadRoutes(){
   if (_routes) return Promise.resolve(_routes);
-  return fetch('./routes.json?v=20261212', { cache: 'force-cache' }).then(r => r.json()).then(d => { _routes = d; return d; });
+  return fetch('./routes.json?v=20261213', { cache: 'force-cache' }).then(r => r.json()).then(d => { _routes = d; return d; });
 }
 function drawCourse(r, idx){
   const c = r.cs[idx];
