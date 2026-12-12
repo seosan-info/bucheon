@@ -320,18 +320,26 @@ def routes_json_sections(rj) -> list:
     rows = []
     for r in rs:
         cs = [c for c in (r.get("cs") or []) if isinstance(c, dict)]
-        f0 = cs[0].get("f") if cs else r.get("from")
-        t0 = cs[0].get("t") if cs else r.get("to")
         nst = sum(len(c.get("stops") or []) for c in cs)
-        rows.append([r.get("no"), r.get("type"), r.get("first") if r.get("first") else f0,
-                     r.get("last") if r.get("last") else t0, nst])
+        # 이 표의 시각 칸은 노선의 첫차·막차다. 정류장 이름으로 대신 채우지 않는다.
+        rows.append([r.get("no"), r.get("type"), r.get("first"), r.get("last"), nst])
     note = "노선 " + fmt(len(rs)) + "개와 정류장 " + fmt(sum(x[4] for x in rows)) + "곳입니다."
     if rj.get("updated"):
         note += f" 자료 기준 {rj['updated']}."
     if rj.get("source"):
         note += f" 출처: {rj['source']}."
-    head = ["노선", "종류", "기점", "종점", "정류장"]
-    html = _table(head, rows)
+    # 시각·숫자 칸은 nw(white-space:nowrap)로 감싸 390px 모바일에서 '04:2 0'처럼 끊기지 않게 한다.
+    head = ["노선", "종류", "첫차", "막차", "정류장"]
+    cells = []
+    for no, tp, first, last, nst in rows:
+        cells.append([
+            f'<span class="nw">{esc(no) if no not in (None, "") else "-"}</span>',
+            esc(tp) if tp not in (None, "") else "-",
+            f'<span class="nw">{esc(first)}</span>' if first else "-",
+            f'<span class="nw">{esc(last)}</span>' if last else "-",
+            f'<span class="nw">{fmt(nst)}</span>',
+        ])
+    html = _table_cells(head, cells)
     # 노선별 정류장 순서
     det = ['<h3>노선별 정류장 순서</h3>']
     for r in rs:
